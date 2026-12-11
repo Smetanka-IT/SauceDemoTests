@@ -1,0 +1,17 @@
+# Build output
+bin/
+obj/
+TestResults/
+
+# IDE
+.vs/
+.vscode/
+.idea/
+*.user
+
+# macOS
+.DS_Store
+
+# Playwright: auth/session state must never be committed
+playwright/.auth/
+auth.json
