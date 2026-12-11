@@ -1,5 +1,6 @@
 using Microsoft.Playwright.NUnit;
 using NUnit.Framework;
+using NUnit.Framework.Interfaces;
 using SauceDemoTests.Support;
 
 namespace SauceDemoTests.Tests;

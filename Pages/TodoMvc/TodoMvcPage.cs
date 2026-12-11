@@ -22,6 +22,8 @@ public class TodoMvcPage
     public ILocator CompletedTodoItems => _page.GetByRole(AriaRole.Listitem)
         .Filter(new() { Has = _page.GetByRole(AriaRole.Checkbox, new() { Checked = true }) });
 
+    public ILocator ItemsLeftCount => _page.GetByTestId("todo-count");
+
     public ILocator TodoItem(string todoText) => TodoItems.Filter(new() { HasText = todoText });
 
     public ILocator DeleteTodoButton(string todoText) =>

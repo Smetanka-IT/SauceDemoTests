@@ -9,6 +9,7 @@ public class TodoMvcTests : TodoMvcBaseTests
     {
         await _todoMvcPage.AddTodoItemAsync(_todoItem);
         await Expect(_todoMvcPage.TodoItems).ToHaveTextAsync(_todoItem);
+        await Expect(_todoMvcPage.ItemsLeftCount).ToHaveTextAsync("1 item left");
     }
 
     [Test]
